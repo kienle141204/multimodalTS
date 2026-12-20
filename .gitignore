@@ -1,0 +1,29 @@
+# run outputs
+logs/
+**/__pycache__/
+*.pyc
+
+# uv envs (re-created by envs/setup_envs.sh; keep the lock/requirement files and the script)
+envs/*/
+envs/*.log
+
+# data (linked/downloaded by scripts/prepare_data.sh)
+data/
+dmmv/dataset
+Time-LLM/dataset/*
+!Time-LLM/dataset/prompt_bank/
+
+# weights and training artefacts
+checkpoints/
+**/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+dmmv/results/
+dmmv/runs/
+ICML25-TimeVLM/results/
+ICML25-TimeVLM/test_results/
+ICML25-TimeVLM/result_*.txt
+Time-LLM/results/

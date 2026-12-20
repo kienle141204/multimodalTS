@@ -1,0 +1,7 @@
+# Shared torch build for all three envs. The repos pin torch 2.2.2 (cu121), which has no
+# kernels for Blackwell GPUs (RTX 50xx / B200, sm_120/sm_100). This is the only deliberate
+# deviation from the authors' environments; it does not change any model hyper-parameter.
+# Installed from https://download.pytorch.org/whl/cu128 (see setup_envs.sh).
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.0

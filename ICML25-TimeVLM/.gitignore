@@ -1,0 +1,10 @@
+checkpoints
+dataset/*
+!dataset/prompt_bank/
+**/__pycache__/
+wandb/
+logs
+results
+test_results
+m4_results
+result_long_term_forecast.txt

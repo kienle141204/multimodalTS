@@ -1,0 +1,4 @@
+# = dmmv/requirements.txt (authors' list, unpinned ">=")
+-r ../dmmv/requirements.txt
+# imported by dmmv/utils/tools.py but missing from the authors' list
+ptflops

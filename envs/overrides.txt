@@ -1,0 +1,6 @@
+# Applied with `uv pip install --override`: keep the shared torch build no matter what a
+# package pins, and lift sympy (TimeVLM pins 1.11.1, torch>=2.5 requires sympy>=1.13.3).
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.0
+sympy>=1.13.3
